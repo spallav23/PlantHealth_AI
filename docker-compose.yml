@@ -1,0 +1,52 @@
+version: '3.9'
+
+services:
+  frontend:
+    build:
+      context: ./Frontend
+      dockerfile: Dockerfile
+    container_name: react_app
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://node_backend:3001
+      - REACT_APP_PYTHON_API_URL=http://python_backend:8000
+    depends_on:
+      - node_backend
+      - python_backend
+    stdin_open: true
+    tty: true
+
+  node_backend:
+    build:
+      context: ./node-backend
+      dockerfile: Dockerfile
+    container_name: node_backend
+    ports:
+      - "3001:3001"
+    environment:
+      - MONGO_URL=mongodb://mongo:27017/mydb
+    depends_on:
+      - mongo
+
+  python_backend:
+    build:
+      context: ./python-backend
+      dockerfile: Dockerfile
+    container_name: python_backend
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mongo
+
+  mongo:
+    image: mongo:6
+    container_name: mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:

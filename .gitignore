@@ -1,0 +1,128 @@
+# Python
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+parts/
+bin/
+var/
+sdist/
+*.egg-info/
+.installed.cfg
+pip-wheel-metadata/
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+.venv*/
+
+# Pyproject/Pep517
+__pypackages__/
+dataset/
+models/
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Django
+db.sqlite3
+media/
+local_settings.py
+
+# Flask
+instance/
+.webassets-cache
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor and IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Frontend / Node
+node_modules/
+bower_components/
+
+# Frontend build outputs
+dist/
+build/
+.next/
+.nuxt/
+.out/
+.public/
+.storybook/
+storybook-static/
+.published/
+
+# Caches
+.cache/
+.parcel-cache/
+.vite/
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Package manager artifacts
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Coverage (frontend)
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+*.tgz
+*.zip
+*.egg
+*.bak
+*~
+*.swp
+*.swo
+
+
+Database/
